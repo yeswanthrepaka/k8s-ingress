@@ -15,7 +15,6 @@ spec:
       project: roboshop
       tier: frontend
       component: app2
-
   template:
     metadata:
       labels: 
