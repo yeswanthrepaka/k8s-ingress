@@ -54,8 +54,14 @@ kind: Ingress
 metadata:
   name: app1
   annotations:
-    # Optional: Controller-specific settings (example for NGINX)
-    nginx.ingress.kubernetes.io/rewrite-target: /
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]'
+    # Need to generate certificate in AWS ACM and update the arn
+    alb.ingress.kubernetes.io/certificate-arn: 'arn:aws:acm:us-east-1:160885265516:certificate/b6983d9a-848d-4898-8335-81c74db10bc3'
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/tags: Project=roboshop
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/group.name: roboshop
+
 spec:
   # Specifies which Ingress Controller processes this file (e.g., nginx, traefik, alb)
   ingressClassName: alb
