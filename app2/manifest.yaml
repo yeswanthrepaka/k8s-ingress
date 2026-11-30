@@ -55,7 +55,7 @@ metadata:
   annotations:
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]'
     # Need to generate certificate in AWS ACM and update the arn
-    alb.ingress.kubernetes.io/certificate-arn: 'arn:aws:acm:us-east-1:402079574041:certificate/730faa6b-40be-4388-ad69-c644f4bc05f6'
+    alb.ingress.kubernetes.io/certificate-arn: 'arn:aws:acm:us-east-1:402079574041:certificate/8fedd31e-91c8-4f2d-b63d-4f1945e41c89'
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/tags: Project=roboshop
     alb.ingress.kubernetes.io/target-type: ip
